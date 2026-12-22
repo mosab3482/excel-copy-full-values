@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="880" height="300" rx="14" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="879" height="299" rx="14" fill="none" stroke="#d0d7de"/>
+
+  <!-- the Excel cell -->
+  <text x="40" y="52" font-size="15" font-weight="600" fill="#57606a">In Excel</text>
+  <rect x="40" y="70" width="210" height="62" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="145" y="110" font-size="30" font-weight="600" fill="#1f2328" text-anchor="middle">2.46</text>
+  <text x="40" y="160" font-size="13" fill="#57606a">shown with 2 decimals</text>
+  <text x="40" y="182" font-size="13" fill="#57606a">the cell really holds</text>
+  <text x="40" y="204" font-size="15" font-weight="600" fill="#1f2328" font-family="Consolas, Menlo, monospace">2.46044164037855</text>
+
+  <!-- Ctrl+C path -->
+  <path d="M270 92 C 360 92, 380 72, 470 72" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#red)"/>
+  <rect x="318" y="44" width="92" height="26" rx="5" fill="#ffebe9" stroke="#cf222e"/>
+  <text x="364" y="62" font-size="13" font-weight="600" fill="#cf222e" text-anchor="middle">Ctrl+C</text>
+  <rect x="480" y="48" width="360" height="50" rx="6" fill="#ffebe9" stroke="#ff8182"/>
+  <text x="498" y="79" font-size="20" font-weight="600" fill="#1f2328" font-family="Consolas, Menlo, monospace">2.46</text>
+  <text x="826" y="79" font-size="13" fill="#cf222e" text-anchor="end">digits lost</text>
+
+  <!-- Ctrl+Shift+C path -->
+  <path d="M270 112 C 360 112, 380 182, 470 182" fill="none" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#green)"/>
+  <rect x="300" y="186" width="128" height="26" rx="5" fill="#dafbe1" stroke="#1a7f37"/>
+  <text x="364" y="204" font-size="13" font-weight="600" fill="#1a7f37" text-anchor="middle">Ctrl+Shift+C</text>
+  <rect x="480" y="158" width="360" height="50" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+  <text x="498" y="189" font-size="20" font-weight="600" fill="#1f2328" font-family="Consolas, Menlo, monospace">2.46044164037855</text>
+  <text x="826" y="189" font-size="13" fill="#1a7f37" text-anchor="end">every digit</text>
+
+  <text x="480" y="244" font-size="13" fill="#57606a">What reaches the page or program you paste into.</text>
+  <text x="480" y="266" font-size="13" fill="#57606a">The workbook itself does not change.</text>
+
+  <defs>
+    <marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#cf222e"/></marker>
+    <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1a7f37"/></marker>
+  </defs>
+</svg>

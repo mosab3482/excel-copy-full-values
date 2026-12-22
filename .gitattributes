@@ -1,0 +1,5 @@
+# The VBA editor needs Windows line endings: keep the module byte for byte, also in the raw download.
+*.bas -text
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary
