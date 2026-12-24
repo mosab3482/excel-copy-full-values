@@ -49,6 +49,9 @@ normal **Ctrl+V**, anywhere: a web page, Word, Notepad, another workbook, a data
 
 Download [`src/FullValueCopy.bas`](src/FullValueCopy.bas) (on that page: the **Download raw file** button), then:
 
+> Prefer slides? The same steps are in a 10-slide PowerPoint guide:
+> [`docs/Copy-Full-Values-Guide.pptx`](docs/Copy-Full-Values-Guide.pptx).
+
 ### 1. Create the Personal Macro Workbook
 
 Skip this step if you already have one (it shows as **VBAProject (PERSONAL.XLSB)** in step 2).
