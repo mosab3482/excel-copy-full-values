@@ -49,7 +49,7 @@ normal **Ctrl+V**, anywhere: a web page, Word, Notepad, another workbook, a data
 
 Download [`src/FullValueCopy.bas`](src/FullValueCopy.bas) (on that page: the **Download raw file** button), then:
 
-> Prefer slides? The same steps are in a 10-slide PowerPoint guide:
+> Prefer slides? Every click with its own picture, including the shortcut, is in an 18-slide PowerPoint guide:
 > [`docs/Copy-Full-Values-Guide.pptx`](docs/Copy-Full-Values-Guide.pptx).
 
 ### 1. Create the Personal Macro Workbook
