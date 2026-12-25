@@ -87,7 +87,8 @@ step 1 can be removed: right-click it > **Remove Module1** > **No**.)
 Close the VBA editor. **When you close Excel, answer Save** to the question about the Personal Macro Workbook,
 otherwise the import is lost.
 
-The shortcut **Ctrl+Shift+C** is assigned by the import itself. To check it or choose another key:
+The shortcut **Ctrl+Shift+C** is assigned by the import itself, and works on every keyboard language (Arabic, Russian,
+Greek...) from the next time Excel starts. To check it or choose another key:
 **View > Macros > View Macros**, select `PERSONAL.XLSB!CopyFullValues`, **Options...**.
 
 ## Use
@@ -123,6 +124,10 @@ Rules for the selection:
 **Nothing happens on Ctrl+Shift+C.**
 Check the shortcut under **View > Macros > View Macros > Options...**. Make sure Excel was saved and reopened after the
 install, and that `PERSONAL.XLSB` still has the module (Alt+F11).
+
+**On a non-Latin keyboard the shortcut selects other cells, or pastes old text.**
+That is a version of the module from before 25 December 2026: its shortcut was tied to the letter C, which an Arabic
+keyboard does not type. Remove the old `FullValueCopy` module, import the current file, save and restart Excel.
 
 **"Macros in this workbook are disabled" / the Personal Macro Workbook does not open.**
 Macros are blocked by a security setting or by your organisation's policy. The Personal Macro Workbook lives in Excel's

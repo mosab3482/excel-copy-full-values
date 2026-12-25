@@ -110,6 +110,13 @@ Attribute CopyFullValues.VB_ProcData.VB_Invoke_Func = "C\n14"
     Application.OnTime Now + TimeSerial(0, 0, 4), "'" & ThisWorkbook.Name & "'!FullValueCopy.ResetStatusBar"
 End Sub
 
+' Runs by itself each time Excel starts (from the Personal Macro Workbook). The shortcut stored with the
+' macro is the LETTER C, which an Arabic, Russian, Greek... keyboard does not type; this also binds the
+' physical C key (key code 67), so Ctrl+Shift+C works whatever the keyboard language is.
+Public Sub Auto_Open()
+    Application.OnKey "^+{67}", "'" & ThisWorkbook.Name & "'!FullValueCopy.CopyFullValues"
+End Sub
+
 Public Sub ResetStatusBar()
     Application.StatusBar = False
 End Sub
